@@ -1,1 +1,31 @@
-{"$schema":"https://schema.tauri.app/config/2","productName":"VideoHub","version":"0.1.0","identifier":"com.videohub.local","build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},"app":{"windows":[{"title":"VideoHub","width":1100,"height":760}],"security":{"csp":"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' https: blob:; connect-src 'self' https:; worker-src 'self' blob:"}},"bundle":{"active":false,"icon":["icons/icon.ico","icons/icon.png"]}}
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "VideoHub",
+  "version": "0.2.0",
+  "identifier": "com.videohub.local",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "VideoHub",
+        "width": 1100,
+        "height": 760
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' https: blob:; connect-src 'self' https:; worker-src 'self' blob:"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ]
+  }
+}

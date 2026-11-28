@@ -22,3 +22,6 @@ npm run tauri -- build --no-bundle
 
 ## 已知限制
 尚無網站搜尋 API、遠端解析、字幕管理、DASH、跨裝置同步、正式安裝包或已簽章 IPA。搜尋僅限匯入的目錄。公開測試 URL 可用性未驗證。請勿匯入不可信任或未授權來源。
+
+## v0.2.0 診斷預覽版
+新增診斷頁面、Rust HEAD 請求與 HTTP 狀態分類。測試端點固定為 example.com，禁止轉址，不讀取內容。Cloudflare 403 案例為靜態示範。原 JSON 插件與播放器保留；尚未加入動態網站解析或 iOS 編譯。Rust 單元測試：`cd src-tauri; cargo test`。本版本未實際編譯驗證。
